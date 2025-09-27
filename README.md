@@ -1,2 +1,0 @@
-# King-redeye
-index.html
